@@ -55,14 +55,16 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "_a_d_s_b_8h_source.html",
-"class_l_l_c_c68.html#a76f46d146fc055b055346f87ff0b83d0",
-"class_lo_ra_w_a_n_node.html#a2176aa3d546e6b00e870a7e1e310c403",
-"class_r_f69.html#ac341945538a84430c61f80f610a94411",
-"class_s_x126x.html#ada508497ee2e70170da3afe078e2fe0e",
-"class_s_x128x.html#a64241c3e766c03b5b4008e6e0cdb5b48",
-"functions_v.html",
-"struct_l_r11x0_gnss_almanac_status__t.html#acec44165b211b49be3ca624ae03bc7cc"
+"class_l_l_c_c68.html#afb9817ac3f8470dc2a5ac5a73b501392",
+"class_l_rxxxx.html",
+"class_r_f69.html",
+"class_s_x126x.html#a423c69b84a17ee7ff5bbc0effc03733b",
+"class_s_x128x.html",
+"functions_type.html",
+"lr1120__transceiver__0202_8h.html#a41b3993acc55d29c9be76a82718c2ba4",
+"struct_multicast_group__t.html#a8e79fa4c7a4db734f1da3082313b229c"
 ];
 
-var SYNCONMSG = 'click to disable panel synchronisation';
-var SYNCOFFMSG = 'click to enable panel synchronisation';
+var SYNCONMSG = 'click to disable panel synchronization';
+var SYNCOFFMSG = 'click to enable panel synchronization';
+var LISTOFALLMEMBERS = 'List of all members';
